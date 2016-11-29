@@ -16,3 +16,14 @@
 ###Updating an event
 
 ![UPDATE](http://i.hizliresim.com/vZ1vjm.png)
+
+#MILESTONE 5
+
+###EVENT PAGE
+![](http://i.hizliresim.com/Mo6BMg.png)
+###INSERTING AN MEETING WITH PLACES FOREIGN KEY
+![](http://i.hizliresim.com/JqpzgQ.png)
+###INSERTED MEETING
+![](http://i.hizliresim.com/DBl5vv.png)
+###Participants tab where new participants can be added (However i couldn't add user to user table so i couldn't test this part)
+![](http://i.hizliresim.com/l3kNgJ.png)
